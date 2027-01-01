@@ -46,3 +46,16 @@ The NOT EXISTS operator was used to identify products that had never appeared in
 This helped identify products that had not recorded any ordering activity. A total of 18 products were not ordered
 <img width="927" height="461" alt="image" src="https://github.com/user-attachments/assets/ef0d2e7e-e396-47ef-ac71-fa3824f19938" />
 
+# Business Insights and Reccommendations
+# Business Insights
+- **Heavy Skew Toward High-End Fragrances:** The Beauty category average price (1,119.46) is heavily pulled upward by two outlier fragrances Nairobi Musk Perfume 100ml (5,850) and Savanna Scents Perfume 100ml (5,220). Both are priced more than four to five times higher than the category average, creating massive price gaps (4,730.54 and 4,100.54, respectively).
+- **Tight Clustering of Mid-Tier Premium Items**: Outside of those two flagship 100ml perfumes, the remaining six visible above-average products cluster closely together between 1,349.1 and 1,592.1. This means their premiums over the category average are relatively modest (229.64 to 472.64), indicating a distinct middle-upper tier for everyday cosmetics, skincare, and hair products.
+- **Strong Brand Positioning by Nairobi Musk**: The Nairobi Musk brand accounts for three of the top six premium products in the visible Beauty list (the 100ml perfume, 50ml perfume, and 50ml beard oil), signaling consistent premium positioning across multiple product lines and sizes.
+-**Effective Size-Based Tiering**: Comparing the Nairobi Musk Perfume 100ml (5,850) with the 50ml variant (1,476) reveals a steep price jump nearly four times the price for double the volume suggesting the 100ml bottle may be priced as a luxury anchor rather than on a strict per-milliliter basis.
+
+## Recommendations
+- **Introduce Value-Driven Anchoring and Bundles**: Pair the high-priced 100ml perfumes with lower-priced items like the Nairobi Musk Beard Oil 50ml or Bella Naturals Lipstick Gloss in curated gift sets. This improves perceived value and encourages higher basket sizes without directly discounting flagship fragrances.
+-**Audit the 100ml vs. 50ml Perfume Pricing:** Review sales volume and conversion rates for Nairobi Musk Perfume 100ml (5,850) versus the 50ml version (1,476). If the 100ml unit moves slowly, test a price adjustment or introduce an intermediate size (e.g., 75ml) to capture customers priced out of the top tier.
+-**Use Median Alongside Mean for Future Pricing Reviews:** Because extreme outliers like the two 100ml perfumes inflate the mean (1,119.46), the pricing team should also evaluate the median category price when benchmarking everyday Beauty items. This will prevent lower and mid-priced products from appearing cheaper than they actually are relative to the core catalogue.
+-**Run Targeted Promotions on Mid-Tier Premium Products:** Focus seasonal discounts or loyalty perks on the tightly clustered tier (1,349.1 to 1,592.1), such as Nivea Face Wash 250ml and Afro Glow Hair Braids Long Value Pack, where modest price reductions can easily cross psychological thresholds closer to the category average and drive repeat purchases.
+
